@@ -1,5 +1,5 @@
 {
-    "name": "laminas/laminas-filter",
+    "name": "magento/magento-zf-filter",
     "description": "Programmatically filter and normalize data and files",
     "license": "BSD-3-Clause",
     "keywords": [
@@ -47,6 +47,9 @@
         "psalm/plugin-phpunit": "^0.19.0",
         "psr/http-factory": "^1.1.0",
         "vimeo/psalm": "^5.26.1"
+    },
+    "replace": {
+        "laminas/laminas-filter": "2.42.1"
     },
     "conflict": {
         "laminas/laminas-validator": "<2.10.1",
